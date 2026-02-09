@@ -1,0 +1,201 @@
+
+
+#menu{
+    float: left;
+    margin-top: 93px;
+    width: 453px;
+}
+
+#menu a:hover{
+    color: black;
+}
+
+#menu a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #fff;
+}
+
+#menu ul{
+    list-style: none;
+    background: linear-gradient(to bottom, #ddd, #656);
+    padding: 0px;
+    margin: 0px;
+}
+
+#menu li{
+    height: 57px;
+    display: table-cell;
+    text-align: center;
+    vertical-align: middle;
+    width: 150px;
+    border-right: 1px solid #062;
+}
+
+body{
+    margin: 0 auto;
+    width: 960px;
+    background-color: #ddd;
+    padding: 0px;
+    background: url(Img/fundo.gif) repeat-x;
+}
+
+#cab img{
+    float: left;
+}
+
+#social{
+    float: right;
+    margin-top: 40px
+}
+
+#social img{
+    width: 32px;
+    height: 32px;
+}
+
+.fix{
+    clear: both;
+}
+
+#cxLateral{
+    margin-top: 60px;
+    float: right;
+    background:#ddd;
+    width: 190px;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#cxLateral h1{
+    font-size: 15pt;
+    text-align: center;
+    border-bottom: 1px solid #000;
+}
+
+#cxLateral h2{
+    font-size: 15pt;
+}
+
+#cxLateral p{
+    text-align: justify;
+}
+
+#main{
+    margin-top: 60px;
+    background: #eee;
+    width: 730px;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#main h1{
+    font-size: 20pt;
+    border-bottom: 1px solid #000;
+}
+
+#main h2{
+    font-size: 15pt;
+}
+
+#main p{
+    text-align: justify;
+}
+
+footer{
+    color: #888;
+    border: 1px solid black;
+    margin-top: 15px;
+}
+
+footer p{
+    display: inline-block;
+    width: 316px;
+    text-align: center;
+}
+
+#slider{
+width:960px;
+height:384px;
+margin-top:65px;
+margin-bottom:10px;
+box-shadow: 3px 4px 8px 5px  rgba(0, 0, 0, 0.8);
+}
+#slider img{
+width:960px;
+height:384px;
+}
+#b1{
+position: relative;
+left: 0px;
+top: 0px;
+}
+
+#b2{
+    position: relative;
+    left: 0px;
+    top: -388px;
+}
+#b3{
+position: relative;
+left:0px;
+top: -776px;
+}
+
+#contato label, #contato h1{
+    align-items: center;
+    font-size: 15pt;
+    font-weight: bold;
+    font-family: Arial;
+    color: #777;
+}
+
+#contato input{
+    font-size: 15pt;
+    color: #000;
+}
+
+#Form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 80px;
+    border: 1px solid;
+    border-radius: 15px;
+    box-shadow: 2px 2px 15px 2px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+#Form h1{
+    text-align: center;
+    margin-top: 0;
+}
+
+
+#Form label{
+    text-align: justify;
+    margin: 15px 0px 20px 0px;
+}
+
+.botao{
+    display: flex;
+    justify-content: center;
+}
+.botao input{
+    box-shadow: 3px 2px 10px 1px rgb(0, 0, 0);
+    margin: 0 auto;
+    width: 200px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: #669999;
+    border: 0px;
+    cursor: pointer;
+}
+
+.botao input:hover{
+    background-color: antiquewhite;
+    box-shadow: 3px 2px 10px 1px rgb(255, 255, 255);
+}
+
+#modulos{
+    margin-top: 80px;
+}
